@@ -1,7 +1,7 @@
 {
-  "version": "231",
+  "version": "233",
   "zip": "https://dinushaprabhathsanjeewa-png.github.io/dinexpos/POS-App.zip",
-  "sha256": "79d7f854809cde1f51f94dac2b50410735bfe69052d80c69edcca3a4ac067d26",
-  "notes": "New update address; new licence key; TSC labels print direct",
+  "sha256": "4c77d64490cdb92aaaa122fa336954171347c4f4e3ea83e304c38dd7ec0af35a",
+  "notes": "QR labels fit 30x15; billing screen fits any display; new update address and licence key",
   "released": "2026-12-22"
 }
