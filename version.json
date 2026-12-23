@@ -1,7 +1,7 @@
 {
-  "version": "234",
+  "version": "235",
   "zip": "https://dinushaprabhathsanjeewa-png.github.io/dinexpos/POS-App.zip",
-  "sha256": "b992f22b1fc5b453a63416318d8a5941d109e649aab3bb263a827ed8d7f59e70",
-  "notes": "Cash drawer pulses pin 2 and pin 5; QR labels fit 30x15; billing screen fits any display",
-  "released": "2026-12-22"
+  "sha256": "48c84f707d5a0e05c8610803a304ab33c3ca13222d4d87a4391eae6f2b852ee5",
+  "notes": "Barcode stickers: Print labels now prints the same way as Test row",
+  "released": "2026-12-23"
 }
